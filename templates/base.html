@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}AnorTeam — B2B IT-Studiya & Dasturiy Yechimlar{% endblock %}</title>
+    <meta name="description" content="Biznesingizni avtomatlashtiruvchi tizimlar va veb-platformalar quramiz. AnorDesk ekotizimi va B2B avtomatlashtirish tizimlari mualliflari.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 72px; /* sticky navbar offset (h-16 = 64px + 8px buffer) */
+        }
+        /* Focus ring for accessibility */
+        :focus-visible {
+            outline: 2px solid #1E3D73;
+            outline-offset: 2px;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body class="bg-white text-[#0F172A] font-sans antialiased selection:bg-[#FEF2F2] selection:text-[#B91C1C]">
+    {% block content %}{% endblock %}
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            lucide.createIcons();
+        });
+    </script>
+    {% block scripts %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,681 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<!-- ========== NAVBAR ========== -->
+<header class="sticky top-0 h-16 bg-white/90 backdrop-blur-md border-b border-[#E2E8F0] z-50">
+    <div class="max-w-5xl mx-auto px-6 h-full flex items-center justify-between">
+        <a href="#" class="flex items-center gap-2.5">
+            <!-- Minimalist 3-peak crown matching sketch -->
+            <svg width="26" height="22" viewBox="0 0 28 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0">
+                <path d="M4 19.5 L2 9.5 L8.5 14 L14 4 L19.5 14 L26 9.5 L24 19.5 Z"
+                    stroke="#B91C1C" stroke-width="2.2"
+                    stroke-linejoin="round" stroke-linecap="round"/>
+            </svg>
+            <span class="text-base tracking-tight">
+                <span class="font-bold text-[#0F172A]">Anor</span><span class="font-medium text-[#475569]">Team</span>
+            </span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-7">
+            <a href="#services" class="text-sm font-medium text-[#475569] hover:text-[#0F172A] transition-colors">Xizmatlar</a>
+            <a href="#process" class="text-sm font-medium text-[#475569] hover:text-[#0F172A] transition-colors">Jarayon</a>
+            <a href="#projects" class="text-sm font-medium text-[#475569] hover:text-[#0F172A] transition-colors">Loyihalar</a>
+            <a href="#contact" class="text-sm font-medium text-[#475569] hover:text-[#0F172A] transition-colors">Bog'lanish</a>
+            <a href="#contact" class="bg-[#B91C1C] hover:bg-[#991B1B] text-white text-sm font-semibold px-4 py-2 rounded-lg transition-colors shadow-sm">Boshlash</a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" aria-label="Menyuni ochish" class="md:hidden p-2 text-[#475569] hover:text-[#0F172A] transition-colors">
+            <i data-lucide="menu" class="w-5 h-5" stroke-width="1.5"></i>
+        </button>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-[#E2E8F0] px-6 py-4 space-y-3">
+        <a href="#services" class="mobile-nav-link block text-sm font-medium text-[#475569] hover:text-[#0F172A] py-1">Xizmatlar</a>
+        <a href="#process" class="mobile-nav-link block text-sm font-medium text-[#475569] hover:text-[#0F172A] py-1">Jarayon</a>
+        <a href="#projects" class="mobile-nav-link block text-sm font-medium text-[#475569] hover:text-[#0F172A] py-1">Loyihalar</a>
+        <a href="#contact" class="mobile-nav-link block text-sm font-medium text-[#475569] hover:text-[#0F172A] py-1">Bog'lanish</a>
+        <a href="#contact" class="mobile-nav-link block text-center bg-[#B91C1C] hover:bg-[#991B1B] text-white text-sm font-semibold px-4 py-2.5 rounded-lg transition-colors">Boshlash</a>
+    </div>
+</header>
+
+<main>
+    <!-- ========== HERO ========== -->
+    <section class="max-w-3xl mx-auto text-center pt-28 pb-20 md:pt-36 md:pb-28 px-6">
+        <div class="inline-flex items-center gap-2 border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-1.5 rounded-full text-xs font-medium text-[#1E3D73]">
+            <span class="w-2 h-2 rounded-full bg-[#B91C1C]"></span>
+            <span>Andijon · B2B IT-Studiya · 2026</span>
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl md:text-[52px] font-bold tracking-tight text-[#0F172A] leading-[1.15] mt-6">
+            G'oyangizni ishlaydigan raqamli mahsulotga aylantiramiz.
+        </h1>
+
+        <p class="text-base sm:text-lg text-[#475569] mt-6 max-w-2xl mx-auto leading-relaxed">
+            Startap MVP va g'oyalarni prototipdan ishga tushirish, zamonaviy portfolio veb-saytlar hamda biznesni avtomatlashtiruvchi qulay tizimlar quramiz.
+        </p>
+
+        <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+            <a href="#contact" class="w-full sm:w-auto bg-[#B91C1C] hover:bg-[#991B1B] text-white px-7 py-3.5 rounded-lg text-sm font-semibold transition-colors shadow-sm">
+                Loyihani muhokama qilish
+            </a>
+            <a href="#projects" class="w-full sm:w-auto bg-white hover:bg-[#F8FAFC] text-[#0F172A] border border-[#E2E8F0] hover:border-[#CBD5E1] px-7 py-3.5 rounded-lg text-sm font-semibold transition-colors">
+                Ishlarimizni ko'rish
+            </a>
+        </div>
+
+        <p class="mt-10 text-xs text-[#94A3B8]">
+            AnorDesk ekotizimi va B2B avtomatlashtirish tizimlari mualliflari.
+        </p>
+    </section>
+
+    <!-- ========== VALUE / TRUST BAR ========== -->
+    <section class="border-y border-[#E2E8F0] bg-[#F8FAFC]">
+        <div class="max-w-5xl mx-auto px-6 py-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-0 lg:divide-x divide-[#E2E8F0]">
+            <div class="flex items-center gap-3.5 lg:px-6">
+                <div class="w-10 h-10 rounded-lg bg-white border border-[#E2E8F0] flex items-center justify-center shrink-0 text-[#1E3D73] shadow-sm">
+                    <i data-lucide="file-check-2" class="w-5 h-5" stroke-width="1.75"></i>
+                </div>
+                <div>
+                    <h4 class="text-sm font-semibold text-[#0F172A]">Rasmiy shartnoma</h4>
+                    <p class="text-xs text-[#64748B] mt-0.5">Muddat va majburiyatlar kafolati</p>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-3.5 lg:px-6">
+                <div class="w-10 h-10 rounded-lg bg-white border border-[#E2E8F0] flex items-center justify-center shrink-0 text-[#1E3D73] shadow-sm">
+                    <i data-lucide="shield-check" class="w-5 h-5" stroke-width="1.75"></i>
+                </div>
+                <div>
+                    <h4 class="text-sm font-semibold text-[#0F172A]">NDA & Maxfiylik</h4>
+                    <p class="text-xs text-[#64748B] mt-0.5">Biznes ma'lumotlaringiz xavfsiz</p>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-3.5 lg:px-6">
+                <div class="w-10 h-10 rounded-lg bg-white border border-[#E2E8F0] flex items-center justify-center shrink-0 text-[#1E3D73] shadow-sm">
+                    <i data-lucide="clock" class="w-5 h-5" stroke-width="1.75"></i>
+                </div>
+                <div>
+                    <h4 class="text-sm font-semibold text-[#0F172A]">Haftalik hisobot</h4>
+                    <p class="text-xs text-[#64748B] mt-0.5">Har bosqichda jonli demo</p>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-3.5 lg:px-6">
+                <div class="w-10 h-10 rounded-lg bg-white border border-[#E2E8F0] flex items-center justify-center shrink-0 text-[#1E3D73] shadow-sm">
+                    <i data-lucide="headphones" class="w-5 h-5" stroke-width="1.75"></i>
+                </div>
+                <div>
+                    <h4 class="text-sm font-semibold text-[#0F172A]">Texnik ko'mak</h4>
+                    <p class="text-xs text-[#64748B] mt-0.5">Ishga tushgandan so'ng ham</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SERVICES ========== -->
+    <section id="services" class="py-24 border-b border-[#E2E8F0]">
+        <div class="max-w-5xl mx-auto px-6">
+            <span class="text-xs font-semibold uppercase tracking-wider text-[#B91C1C]">Xizmatlar</span>
+            <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mt-2 mb-12">
+                <h2 class="text-2xl md:text-3xl font-bold text-[#0F172A] tracking-tight">Asosiy yo'nalishlarimiz</h2>
+                <p class="text-sm text-[#64748B] max-w-xs sm:text-right">Har bir yo'nalishda to'liq tsikl: loyihalashdan ishga tushirishgacha.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Card 1: Startups / MVP -->
+                <div class="p-7 rounded-xl bg-[#DBEAFE] border border-[#BFDBFE] hover:border-[#93C5FD] hover:shadow-sm transition-all group">
+                    <div class="w-11 h-11 rounded-xl flex items-center justify-center mb-5 bg-[#1E3D73] group-hover:bg-[#15325F] transition-colors">
+                        <i data-lucide="lightbulb" class="w-5 h-5 text-white" stroke-width="1.5"></i>
+                    </div>
+                    <h3 class="text-base font-semibold text-[#0F172A] mb-2">Startap & MVP Ishlab Chiqish</h3>
+                    <p class="text-sm text-[#475569] leading-relaxed">
+                        G'oyangiz bormi? Uni qog'ozdan chiqarib, tez muddatda bozorga taqdim etiladigan birinchi ishchi (MVP) dasturga aylantiramiz.
+                    </p>
+                </div>
+
+                <!-- Card 2: Websites / Portfolio -->
+                <div class="p-7 rounded-xl bg-[#DBEAFE] border border-[#BFDBFE] hover:border-[#93C5FD] hover:shadow-sm transition-all group">
+                    <div class="w-11 h-11 rounded-xl flex items-center justify-center mb-5 bg-[#1E3D73] group-hover:bg-[#15325F] transition-colors">
+                        <i data-lucide="layout-template" class="w-5 h-5 text-white" stroke-width="1.5"></i>
+                    </div>
+                    <h3 class="text-base font-semibold text-[#0F172A] mb-2">Portfolio & Landing Sahifalar</h3>
+                    <p class="text-sm text-[#475569] leading-relaxed">
+                        Shaxsiy brend, mutaxassislar yoki kompaniyalar uchun mijozlarni jalb qiluvchi, zamonaviy va tezkor veb-saytlar.
+                    </p>
+                </div>
+
+                <!-- Card 3: Systems / Bots / CRM -->
+                <div class="p-7 rounded-xl bg-[#DBEAFE] border border-[#BFDBFE] hover:border-[#93C5FD] hover:shadow-sm transition-all group">
+                    <div class="w-11 h-11 rounded-xl flex items-center justify-center mb-5 bg-[#1E3D73] group-hover:bg-[#15325F] transition-colors">
+                        <i data-lucide="cpu" class="w-5 h-5 text-white" stroke-width="1.5"></i>
+                    </div>
+                    <h3 class="text-base font-semibold text-[#0F172A] mb-2">Boshqaruv Tizimlari & Botlar</h3>
+                    <p class="text-sm text-[#475569] leading-relaxed">
+                        Mijozlar bilan ishlash (CRM), ichki boshqaruv panellari, Telegram botlar va avtomatlashtirilgan qulay servislar.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== HOW WE WORK ========== -->
+    <section id="process" class="py-24 border-b border-[#E2E8F0] bg-[#F8FAFC]">
+        <div class="max-w-5xl mx-auto px-6">
+            <span class="text-xs font-semibold uppercase tracking-wider text-[#B91C1C]">Jarayon</span>
+            <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mt-2 mb-14">
+                <h2 class="text-2xl md:text-3xl font-bold text-[#0F172A] tracking-tight">Biz bilan ishlash qanday?</h2>
+                <p class="text-sm text-[#64748B] max-w-xs sm:text-right">Har bir bosqichda siz jarayondan to'liq xabardor bo'lasiz.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Step 1 -->
+                <div>
+                    <div class="flex items-center gap-3 mb-5">
+                        <div class="w-10 h-10 rounded-xl bg-[#B91C1C] flex items-center justify-center shrink-0 shadow-sm">
+                            <i data-lucide="message-circle" class="w-5 h-5 text-white" stroke-width="1.5"></i>
+                        </div>
+                        <span class="text-xs font-bold text-[#B91C1C] uppercase tracking-wider">01</span>
+                    </div>
+                    <h3 class="text-sm font-semibold text-[#0F172A] mb-2">Murojaat & Muhokama</h3>
+                    <p class="text-xs text-[#64748B] leading-relaxed">
+                        Siz bilan loyiha haqida batafsil suhbatlashamiz. Maqsad, muddat va taxminiy byudjetni birgalikda aniqlaymiz.
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div>
+                    <div class="flex items-center gap-3 mb-5">
+                        <div class="w-10 h-10 rounded-xl bg-[#1E3D73] flex items-center justify-center shrink-0 shadow-sm">
+                            <i data-lucide="layout-panel-left" class="w-5 h-5 text-white" stroke-width="1.5"></i>
+                        </div>
+                        <span class="text-xs font-bold text-[#1E3D73] uppercase tracking-wider">02</span>
+                    </div>
+                    <h3 class="text-sm font-semibold text-[#0F172A] mb-2">Tahlil & Dizayn</h3>
+                    <p class="text-xs text-[#64748B] leading-relaxed">
+                        Texnik topshiriq, tizim arxitekturasi va UI maketi tayyorlanadi. Sizdan tasdiqlash olingach, keyingi bosqichga o'tiladi.
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div>
+                    <div class="flex items-center gap-3 mb-5">
+                        <div class="w-10 h-10 rounded-xl bg-[#1E3D73] flex items-center justify-center shrink-0 shadow-sm">
+                            <i data-lucide="code-2" class="w-5 h-5 text-white" stroke-width="1.5"></i>
+                        </div>
+                        <span class="text-xs font-bold text-[#1E3D73] uppercase tracking-wider">03</span>
+                    </div>
+                    <h3 class="text-sm font-semibold text-[#0F172A] mb-2">Ishlab chiqish</h3>
+                    <p class="text-xs text-[#64748B] leading-relaxed">
+                        Iterativ tarzda kod yoziladi. Har hafta yangilanishlar va demo ko'rsatiladi — siz doim nazorat qilasiz.
+                    </p>
+                </div>
+
+                <!-- Step 4 -->
+                <div>
+                    <div class="flex items-center gap-3 mb-5">
+                        <div class="w-10 h-10 rounded-xl bg-[#B91C1C] flex items-center justify-center shrink-0 shadow-sm">
+                            <i data-lucide="rocket" class="w-5 h-5 text-white" stroke-width="1.5"></i>
+                        </div>
+                        <span class="text-xs font-bold text-[#B91C1C] uppercase tracking-wider">04</span>
+                    </div>
+                    <h3 class="text-sm font-semibold text-[#0F172A] mb-2">Topshirish & Qo'llab-quvvatlash</h3>
+                    <p class="text-xs text-[#64748B] leading-relaxed">
+                        Mahsulot ishga tushiriladi, jamoa o'qitiladi. Keyin ham texnik ko'mak va rivojlantirish davom etadi.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PORTFOLIO ========== -->
+    <section id="projects" class="py-24 border-b border-[#E2E8F0]">
+        <div class="max-w-5xl mx-auto px-6">
+            <span class="text-xs font-semibold uppercase tracking-wider text-[#B91C1C]">Loyihalar</span>
+            <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mt-2 mb-12">
+                <h2 class="text-2xl md:text-3xl font-bold text-[#0F172A] tracking-tight">Amalga oshirilgan tizimlar</h2>
+                <p class="text-sm text-[#64748B] max-w-xs sm:text-right">Har bir loyiha mijozning real muammosini hal qilish uchun yaratilgan.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                {% for project in projects %}
+                <div class="p-7 rounded-xl border flex flex-col justify-between min-h-[240px] transition-colors"
+                     style="background-color:{% if project.tag_style == 'anor' %}#FEF2F2{% else %}#DBEAFE{% endif %}; border-color:{% if project.tag_style == 'anor' %}#FECACA{% else %}#BFDBFE{% endif %};">
+                    <div>
+                        <span class="inline-block px-2.5 py-1 rounded-md text-xs font-semibold mb-4"
+                              style="background-color:{% if project.tag_style == 'anor' %}#B91C1C{% else %}#1E3D73{% endif %}; color:#ffffff;">
+                            {{ project.category_tag }}
+                        </span>
+                        <h3 class="text-base font-semibold text-[#0F172A] mb-2">{{ project.title }}</h3>
+                        <p class="text-sm text-[#475569] leading-relaxed">
+                            {{ project.description }}
+                        </p>
+                    </div>
+
+                    <div class="mt-6 pt-4 border-t" style="border-color:{% if project.tag_style == 'anor' %}#FECACA{% else %}#BFDBFE{% endif %};">
+                        {% if project.url %}
+                        <a href="{{ project.url }}" target="_blank" rel="noopener"
+                           class="text-xs font-semibold flex items-center justify-between hover:underline"
+                           style="color:{% if project.tag_style == 'anor' %}#B91C1C{% else %}#1E3D73{% endif %};">
+                            <span>{{ project.url_label|default:project.url }}</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4" stroke-width="1.5"></i>
+                        </a>
+                        {% else %}
+                        <span class="text-xs text-[#64748B]">{{ project.footer_meta }}</span>
+                        {% endif %}
+                    </div>
+                </div>
+                {% empty %}
+                <div class="col-span-3 py-16 text-center">
+                    <p class="text-sm text-[#94A3B8]">Loyihalar tez orada qo'shiladi.</p>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SPECIAL LAUNCH OFFER (1 OY BEPUL SINOV) ========== -->
+    <section class="py-16 bg-gradient-to-b from-[#FEF2F2] to-white border-b border-[#FECACA]">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="p-8 sm:p-12 rounded-2xl border-2 border-dashed border-[#B91C1C]/30 bg-white shadow-sm flex flex-col md:flex-row items-center justify-between gap-8">
+                <div class="max-w-2xl">
+                    <div class="inline-flex items-center gap-2 bg-[#FEF2F2] border border-[#FECACA] px-3 py-1 rounded-full text-xs font-bold text-[#B91C1C] mb-4">
+                        <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                        <span>Startaplar & Yangi Loyihalar uchun Maxsus Taklif</span>
+                    </div>
+                    <h3 class="text-2xl sm:text-3xl font-bold text-[#0F172A] tracking-tight">
+                        1 Oylik Bepul Sinov Davri
+                    </h3>
+                    <p class="text-sm sm:text-base text-[#475569] mt-3 leading-relaxed">
+                        Kompaniyamiz faoliyatini boshlayotgani munosabati bilan, dastur yoki tizim ishlab chiqilgach, uni <strong class="text-[#0F172A]">1 oy davomida real ish jarayonida mutlaqo bepul</strong> sinab ko'rasiz. Natija siz kutgandek bo'lsa va tizim sizga yoqsa — hamkorlikni davom ettiramiz!
+                    </p>
+                    <div class="flex flex-wrap items-center gap-y-2 gap-x-6 mt-5 text-xs font-semibold text-[#1E3D73]">
+                        <span class="flex items-center gap-1.5"><i data-lucide="check" class="w-4 h-4 text-[#B91C1C]"></i> Hech qanday oldindan yashirin to'lovsiz</span>
+                        <span class="flex items-center gap-1.5"><i data-lucide="check" class="w-4 h-4 text-[#B91C1C]"></i> 30 kunlik bepul texnik ko'mak</span>
+                        <span class="flex items-center gap-1.5"><i data-lucide="check" class="w-4 h-4 text-[#B91C1C]"></i> 100% xavf-xatarsiz</span>
+                    </div>
+                </div>
+                <div class="shrink-0 w-full md:w-auto text-center">
+                    <a href="#contact" class="inline-block w-full sm:w-auto bg-[#B91C1C] hover:bg-[#991B1B] text-white text-sm font-bold px-8 py-4 rounded-xl shadow-md hover:shadow-lg transition-all text-center">
+                        Sinov uchun so'rov berish
+                    </a>
+                    <p class="text-[11px] text-[#94A3B8] mt-2">Dastlabki 5 ta loyiha uchun o'rin cheklangan</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== MODERN TECH STACK (DIFFERENZ SYSTEM STYLE) ========== -->
+    <section class="py-24 border-b border-[#E2E8F0] bg-[#F8FAFC]">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="inline-block px-3 py-1 rounded-md text-xs font-semibold bg-[#DBEAFE] text-[#1E3D73] mb-3">Technology Stack</span>
+                <h2 class="text-2xl md:text-3xl font-bold text-[#0F172A] tracking-tight">Biz foydalanadigan zamonaviy texnologiyalar</h2>
+                <p class="text-sm text-[#64748B] mt-2">Xavfsiz, tezkor va kelajakda kengaytirish oson bo'lgan zamonaviy vositalar.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1: Frontend & Web -->
+                <div class="p-6 bg-white rounded-xl border border-[#E2E8F0] shadow-sm hover:border-[#BFDBFE] transition-colors">
+                    <div class="flex items-center gap-2.5 mb-5 pb-3 border-b border-[#F1F5F9]">
+                        <i data-lucide="monitor" class="w-5 h-5 text-[#1E3D73]" stroke-width="1.75"></i>
+                        <h3 class="font-bold text-sm text-[#0F172A]">Frontend & Web</h3>
+                    </div>
+                    <ul class="space-y-3.5 text-xs text-[#334155]">
+                        <li class="flex items-center gap-3 font-semibold">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" class="w-5 h-5 shrink-0" alt="React">
+                            <span>React & Next.js</span>
+                        </li>
+                        <li class="flex items-center gap-3 font-semibold">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" class="w-5 h-5 shrink-0" alt="Tailwind">
+                            <span>Tailwind CSS</span>
+                        </li>
+                        <li class="flex items-center gap-3 font-semibold">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" class="w-5 h-5 shrink-0" alt="TypeScript">
+                            <span>TypeScript / JS</span>
+                        </li>
+                        <li class="flex items-center gap-3 font-semibold">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" class="w-5 h-5 shrink-0" alt="HTML5">
+                            <span>HTML5 & Modern UI</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Card 2: Backend & Core -->
+                <div class="p-6 bg-white rounded-xl border border-[#E2E8F0] shadow-sm hover:border-[#BFDBFE] transition-colors">
+                    <div class="flex items-center gap-2.5 mb-5 pb-3 border-b border-[#F1F5F9]">
+                        <i data-lucide="server" class="w-5 h-5 text-[#1E3D73]" stroke-width="1.75"></i>
+                        <h3 class="font-bold text-sm text-[#0F172A]">Backend & Core</h3>
+                    </div>
+                    <ul class="space-y-3.5 text-xs text-[#334155]">
+                        <li class="flex items-center gap-3 font-semibold">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" class="w-5 h-5 shrink-0" alt="Python">
+                            <span>Python 3.12+</span>
+                        </li>
+                        <li class="flex items-center gap-3 font-semibold">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" class="w-5 h-5 shrink-0" alt="Django">
+                            <span>Django & REST API</span>
+                        </li>
+                        <li class="flex items-center gap-3 font-semibold">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" class="w-5 h-5 shrink-0" alt="FastAPI">
+                            <span>RESTful Mikroservis</span>
+                        </li>
+                        <li class="flex items-center gap-3 font-semibold">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" class="w-5 h-5 shrink-0" alt="NodeJS">
+                            <span>Asinxron xizmatlar</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Card 3: Databases -->
+                <div class="p-6 bg-white rounded-xl border border-[#E2E8F0] shadow-sm hover:border-[#BFDBFE] transition-colors">
+                    <div class="flex items-center gap-2.5 mb-5 pb-3 border-b border-[#F1F5F9]">
+                        <i data-lucide="database" class="w-5 h-5 text-[#1E3D73]" stroke-width="1.75"></i>
+                        <h3 class="font-bold text-sm text-[#0F172A]">Ma'lumotlar Bazasi</h3>
+                    </div>
+                    <ul class="space-y-3.5 text-xs text-[#334155]">
+                        <li class="flex items-center gap-3 font-semibold">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" class="w-5 h-5 shrink-0" alt="PostgreSQL">
+                            <span>PostgreSQL (B2B asosi)</span>
+                        </li>
+                        <li class="flex items-center gap-3 font-semibold">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" class="w-5 h-5 shrink-0" alt="Redis">
+                            <span>Redis (Kesh & Tezlik)</span>
+                        </li>
+                        <li class="flex items-center gap-3 font-semibold">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" class="w-5 h-5 shrink-0" alt="SQLite">
+                            <span>SQLite (Prototip)</span>
+                        </li>
+                        <li class="flex items-center gap-3 font-semibold">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" class="w-5 h-5 shrink-0" alt="NoSQL">
+                            <span>Xavfsiz DB zaxiralash</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Card 4: DevOps & Integrations -->
+                <div class="p-6 bg-white rounded-xl border border-[#E2E8F0] shadow-sm hover:border-[#BFDBFE] transition-colors">
+                    <div class="flex items-center gap-2.5 mb-5 pb-3 border-b border-[#F1F5F9]">
+                        <i data-lucide="cpu" class="w-5 h-5 text-[#1E3D73]" stroke-width="1.75"></i>
+                        <h3 class="font-bold text-sm text-[#0F172A]">Integratsiya & DevOps</h3>
+                    </div>
+                    <ul class="space-y-3.5 text-xs text-[#334155]">
+                        <li class="flex items-center gap-3 font-semibold">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" class="w-5 h-5 shrink-0" alt="Docker">
+                            <span>Docker & Konteynerlash</span>
+                        </li>
+                        <li class="flex items-center gap-3 font-semibold">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" class="w-5 h-5 shrink-0" alt="Linux">
+                            <span>Linux VPS & Nginx</span>
+                        </li>
+                        <li class="flex items-center gap-3 font-semibold">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" class="w-5 h-5 shrink-0" alt="Git">
+                            <span>Git & GitHub CI/CD</span>
+                        </li>
+                        <li class="flex items-center gap-3 font-semibold">
+                            <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z" fill="#229ED9"/></svg>
+                            <span>Telegram Bot API</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FAQ SECTION ========== -->
+    <section class="py-24 border-b border-[#E2E8F0] bg-white">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-xs font-semibold uppercase tracking-wider text-[#B91C1C]">Savol-Javoblar</span>
+                <h2 class="text-2xl md:text-3xl font-bold text-[#0F172A] tracking-tight mt-2">Ko'p beriladigan savollar</h2>
+            </div>
+
+            <div class="space-y-4">
+                <div class="p-6 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC]">
+                    <h3 class="text-base font-semibold text-[#0F172A]">1 oylik bepul sinov qanday ishlaydi?</h3>
+                    <p class="text-sm text-[#475569] mt-2 leading-relaxed">
+                        Biz sizning talablaringiz asosida dastur yoki tizimni ishlab chiqamiz. Ishga tushirilgach, dastlabki 30 kun davomida siz hech qanday oylik to'lovlarsiz tizimdan to'liq foydalanasiz. Agar tizim siz kutgan natijani bermasa, hech qanday majburiyatsiz to'xtatishingiz mumkin.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC]">
+                    <h3 class="text-base font-semibold text-[#0F172A]">Loyiha qancha vaqtda tayyor bo'ladi?</h3>
+                    <p class="text-sm text-[#475569] mt-2 leading-relaxed">
+                        Loyiha ko'lamiga bog'liq: Landing sahifalar va portfolio saytlar odatda 3-7 kun, MVP startap va boshqaruv tizimlari (CRM/ERP) esa 2 haftadan 1 oygacha vaqt oladi. Har bosqichda sizga demo ko'rsatib boriladi.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC]">
+                    <h3 class="text-base font-semibold text-[#0F172A]">Yaratilgan dastur kodi kimning mulki bo'ladi?</h3>
+                    <p class="text-sm text-[#475569] mt-2 leading-relaxed">
+                        Loyihaning to'liq manba kodi (source code) va ma'lumotlar bazasi 100% sizning mulkingizga aylanadi. Biz hech qanday "qulflangan" (vendor-lock) tizimlar qilmaymiz.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="py-24 border-b border-[#E2E8F0]">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="rounded-2xl overflow-hidden border border-[#E2E8F0] grid grid-cols-1 md:grid-cols-2">
+                <!-- Left: Blue Panel -->
+                <div class="p-8 md:p-12" style="background-color:#1A3660; background-image: repeating-linear-gradient(135deg, rgba(255,255,255,0.055) 0px, rgba(255,255,255,0.055) 1px, transparent 1px, transparent 5px), repeating-linear-gradient(45deg, rgba(0,0,0,0.06) 0px, rgba(0,0,0,0.06) 1px, transparent 1px, transparent 5px);">
+                    <span class="inline-block text-xs font-semibold uppercase tracking-wider mb-6" style="color:#BFDBFE;">Bog'lanish</span>
+                    <h2 class="text-2xl md:text-3xl font-bold leading-snug text-white">
+                        G'oyangiz bormi? Keling, uni tizimga aylantiramiz.
+                    </h2>
+                    <p class="text-sm sm:text-base mt-4 leading-relaxed" style="color:#BFDBFE;">
+                        Loyihangiz haqida yozing — 24 soat ichida bog'lanib, bepul konsultatsiya, yechim va 1 oylik sinov shartlarini taklif qilamiz.
+                    </p>
+
+                    <div class="mt-10 space-y-4">
+                        <a href="https://t.me/anorteam" target="_blank" rel="noopener"
+                           class="flex items-center gap-3 text-sm font-medium hover:underline"
+                           style="color:#BFDBFE;">
+                            <i data-lucide="send" class="w-4 h-4 shrink-0" stroke-width="1.5"></i>
+                            <span>@anorteam — Telegram orqali tezkor aloqa</span>
+                        </a>
+                        <div class="flex items-center gap-3 text-sm" style="color:#BFDBFE;">
+                            <i data-lucide="map-pin" class="w-4 h-4 shrink-0" stroke-width="1.5"></i>
+                            <span>Andijon, O'zbekiston</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Form Panel -->
+                <div class="p-8 md:p-12 bg-white">
+                    {% if messages %}
+                    <div class="border border-[#BFDBFE] rounded-xl p-6 text-center bg-[#DBEAFE]">
+                        <i data-lucide="check-circle-2" class="w-8 h-8 mx-auto mb-3" style="color:#1E3D73;" stroke-width="1.5"></i>
+                        {% for message in messages %}
+                        <p class="text-sm font-medium text-[#0F172A]">{{ message }}</p>
+                        {% endfor %}
+                        <a href="{% url 'home' %}#contact" class="inline-block mt-4 text-xs font-medium text-[#1E3D73] hover:underline">
+                            Yana so'rov yuborish
+                        </a>
+                    </div>
+                    {% else %}
+                    <div class="flex items-center justify-between mb-6">
+                        <p class="text-sm font-semibold text-[#0F172A]">So'rov qoldiring</p>
+                        <span class="text-xs text-[#B91C1C] font-semibold bg-[#FEF2F2] px-2.5 py-1 rounded-md">1 oy bepul sinov</span>
+                    </div>
+                    <form method="POST" action="" class="space-y-4">
+                        {% csrf_token %}
+                        <div>
+                            <label class="block text-xs font-medium text-[#475569] mb-1.5">
+                                Ismingiz <span class="text-[#B91C1C]">*</span>
+                            </label>
+                            <input
+                                type="text"
+                                name="name"
+                                value="{{ form.name.value|default:'' }}"
+                                required
+                                autocomplete="name"
+                                placeholder="Ism Familiya"
+                                class="w-full px-3.5 py-2.5 text-sm bg-white border border-[#E2E8F0] rounded-lg text-[#0F172A] placeholder-[#94A3B8] focus:outline-none focus:border-[#1E3D73] focus:ring-2 focus:ring-[#1E3D73]/10 transition-colors"
+                            >
+                            {% if form.name.errors %}
+                            <p class="text-xs text-[#B91C1C] mt-1">{{ form.name.errors.0 }}</p>
+                            {% endif %}
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-medium text-[#475569] mb-1.5">
+                                Aloqa <span class="text-[#B91C1C]">*</span>
+                            </label>
+                            <input
+                                type="text"
+                                name="contact"
+                                value="{{ form.contact.value|default:'' }}"
+                                required
+                                autocomplete="tel"
+                                placeholder="Telefon yoki Telegram (@username)"
+                                class="w-full px-3.5 py-2.5 text-sm bg-white border border-[#E2E8F0] rounded-lg text-[#0F172A] placeholder-[#94A3B8] focus:outline-none focus:border-[#1E3D73] focus:ring-2 focus:ring-[#1E3D73]/10 transition-colors"
+                            >
+                            {% if form.contact.errors %}
+                            <p class="text-xs text-[#B91C1C] mt-1">{{ form.contact.errors.0 }}</p>
+                            {% endif %}
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-medium text-[#475569] mb-1.5">Loyiha haqida</label>
+                            <textarea
+                                name="message"
+                                rows="3"
+                                autocomplete="off"
+                                placeholder="Qanday g'oya, veb-sayt yoki tizim kerak? Qisqacha tasvirlab bering…"
+                                class="w-full px-3.5 py-2.5 text-sm bg-white border border-[#E2E8F0] rounded-lg text-[#0F172A] placeholder-[#94A3B8] focus:outline-none focus:border-[#1E3D73] focus:ring-2 focus:ring-[#1E3D73]/10 transition-colors resize-none"
+                            >{{ form.message.value|default:'' }}</textarea>
+                            {% if form.message.errors %}
+                            <p class="text-xs text-[#B91C1C] mt-1">{{ form.message.errors.0 }}</p>
+                            {% endif %}
+                        </div>
+
+                        <button type="submit" class="w-full bg-[#B91C1C] hover:bg-[#991B1B] active:bg-[#7F1D1D] text-white text-sm font-semibold py-3 rounded-lg transition-colors">
+                            So'rov yuborish
+                        </button>
+                        <p class="text-xs text-[#94A3B8] text-center">24 soat ichida bepul maslahat beramiz</p>
+                    </form>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- ========== ENTERPRISE FOOTER (DIFFERENZ SYSTEM STYLE) ========== -->
+<footer style="background-color:#10223D; background-image: repeating-linear-gradient(135deg, rgba(255,255,255,0.03) 0px, rgba(255,255,255,0.03) 1px, transparent 1px, transparent 6px);" class="text-white pt-16 pb-12">
+    <div class="max-w-5xl mx-auto px-6">
+        <!-- Top CTA banner in footer -->
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-6 pb-12 border-b border-white/10">
+            <div>
+                <h3 class="text-xl sm:text-2xl font-bold">Keling, yangi loyihani birgalikda boshlaymiz.</h3>
+                <p class="text-xs sm:text-sm text-[#94A3B8] mt-1">G'oyangizni professional dasturchilar jamoasiga ishonib topshiring.</p>
+            </div>
+            <a href="#contact" class="bg-[#B91C1C] hover:bg-[#991B1B] text-white text-xs sm:text-sm font-semibold px-6 py-3 rounded-xl transition-colors shrink-0">
+                Bog'lanish
+            </a>
+        </div>
+
+        <!-- 4-column footer links -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 py-12 border-b border-white/10 text-xs">
+            <!-- Col 1: Brand & Office -->
+            <div>
+                <div class="flex items-center gap-2.5 mb-4">
+                    <svg width="24" height="20" viewBox="0 0 28 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0">
+                        <path d="M4 19.5 L2 9.5 L8.5 14 L14 4 L19.5 14 L26 9.5 L24 19.5 Z"
+                            stroke="#ffffff" stroke-width="2.2"
+                            stroke-linejoin="round" stroke-linecap="round"/>
+                    </svg>
+                    <span class="text-base font-bold tracking-tight text-white">AnorTeam</span>
+                </div>
+                <p class="text-[#94A3B8] leading-relaxed mb-4">
+                    B2B IT-yechimlar, startap MVP va zamonaviy veb-platformalar studiyasi.
+                </p>
+                <div class="space-y-2 text-[#CBD5E1]">
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="map-pin" class="w-4 h-4 text-[#B91C1C] shrink-0"></i>
+                        <span>Andijon, O'zbekiston</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="send" class="w-4 h-4 text-[#B91C1C] shrink-0"></i>
+                        <a href="https://t.me/anorteam" target="_blank" rel="noopener" class="hover:underline">@anorteam</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Col 2: Services -->
+            <div>
+                <h4 class="font-bold text-sm text-white mb-4">Xizmatlar</h4>
+                <ul class="space-y-2.5 text-[#94A3B8]">
+                    <li><a href="#services" class="hover:text-white transition-colors">Startap & MVP ishlab chiqish</a></li>
+                    <li><a href="#services" class="hover:text-white transition-colors">Portfolio & Landing saytlar</a></li>
+                    <li><a href="#services" class="hover:text-white transition-colors">CRM & Boshqaruv tizimlari</a></li>
+                    <li><a href="#services" class="hover:text-white transition-colors">Telegram Botlar</a></li>
+                    <li><a href="#services" class="hover:text-white transition-colors">REST API Integratsiyalari</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 3: Solutions -->
+            <div>
+                <h4 class="font-bold text-sm text-white mb-4">Yechimlar</h4>
+                <ul class="space-y-2.5 text-[#94A3B8]">
+                    <li><span class="text-[#CBD5E1]">AnorDesk ekotizimi</span></li>
+                    <li><span class="text-[#CBD5E1]">Savdo & Ombor avtomatizatsiyasi</span></li>
+                    <li><span class="text-[#CBD5E1]">Mijozlar bilan ishlash (CRM)</span></li>
+                    <li><span class="text-[#CBD5E1]">Kompaniya shaxsiy kabinetlari</span></li>
+                    <li><span class="text-[#CBD5E1]">1 oylik bepul sinov dasturi</span></li>
+                </ul>
+            </div>
+
+            <!-- Col 4: Navigation & Social -->
+            <div>
+                <h4 class="font-bold text-sm text-white mb-4">Kompaniya</h4>
+                <ul class="space-y-2.5 text-[#94A3B8] mb-6">
+                    <li><a href="#process" class="hover:text-white transition-colors">Ish jarayonimiz</a></li>
+                    <li><a href="#projects" class="hover:text-white transition-colors">Bajarilgan ishlar</a></li>
+                    <li><a href="#contact" class="hover:text-white transition-colors">Bog'lanish</a></li>
+                </ul>
+                <div class="flex items-center gap-4 text-[#CBD5E1]">
+                    <a href="https://t.me/anorteam" target="_blank" rel="noopener" class="hover:text-white"><i data-lucide="send" class="w-4 h-4"></i></a>
+                    <a href="https://github.com/mukhammadmaqsud/anorteam" target="_blank" rel="noopener" class="hover:text-white"><i data-lucide="github" class="w-4 h-4"></i></a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener" class="hover:text-white"><i data-lucide="linkedin" class="w-4 h-4"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom bar -->
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 text-xs text-[#64748B]">
+            <span>© 2026 AnorTeam. Barcha huquqlar himoyalangan.</span>
+            <div class="flex items-center gap-6">
+                <span>Andijon, O'zbekiston</span>
+                <span>Maxfiylik siyosati</span>
+            </div>
+        </div>
+    </div>
+</footer>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    (function () {
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        if (!btn || !menu) return;
+
+        btn.addEventListener('click', function () {
+            menu.classList.toggle('hidden');
+        });
+
+        menu.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+            link.addEventListener('click', function () {
+                menu.classList.add('hidden');
+            });
+        });
+    })();
+</script>
+{% endblock %}
